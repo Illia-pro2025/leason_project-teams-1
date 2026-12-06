@@ -3,7 +3,7 @@ export function AdvantagesList({ advantages }) {
   return (
     <ul>
       {advantages.map((item) => {
-        return <AdvantagesItem key={item.id} {...item} />;
+        <AdvantagesItem key={item.id} {...item} />;
       })}
     </ul>
   );

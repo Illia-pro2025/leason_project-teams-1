@@ -14,7 +14,7 @@ export default function Navigation({icon}){
       </>
 
       <div>
-        <span><img src="" alt="man" /></span>
+        <span><img src="#" alt="man" /></span>
         <div>
           <p>Hi, Alex</p>
           <p>E173037</p>
